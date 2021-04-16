@@ -6,7 +6,7 @@ What does the WiCS-4 do?
 * Acts as an automatic antenna switch when working with N1MM.
 * Acts as a manual antenna switch when in manual mode. 
 * Provides band decoder outputs 160-6m.
-* Retains the AC power supply sipped with the RCS-4.
+* Retains the AC power supply shipped with the RCS-4.
 
 Why?
 
