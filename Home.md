@@ -10,7 +10,7 @@ What does the WiCS-4 do?
 
 Why?
 
-* Station automation is key to efficient contesting and provides benefits to the casual operator. 
+* Station automation is key to efficient contesting, but also provides benefits to the casual operator. 
 
 Benefits:
 
